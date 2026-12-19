@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200"><defs>
+<linearGradient id="ab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8BF0FF"/><stop offset=".5" stop-color="#12B8D8"/><stop offset="1" stop-color="#0A6A88"/></linearGradient>
+<linearGradient id="ar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E6FDFF"/><stop offset=".35" stop-color="#67E8F9"/><stop offset=".7" stop-color="#0891B2"/><stop offset="1" stop-color="#67E8F9"/></linearGradient>
+<linearGradient id="ah" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="ae" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#E6FDFF"/></linearGradient>
+<radialGradient id="av" cx=".5" cy=".45" r=".6"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#083344" stop-opacity=".45"/></radialGradient>
+<filter id="as" x="-25%" y="-20%" width="150%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000" flood-opacity=".5"/></filter>
+<filter id="ad" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="1.6" flood-color="#083344" flood-opacity=".7"/></filter>
+</defs><clipPath id="ac"><path d="M100 22 L164 59 V133 L100 177 L36 133 V59 Z"/></clipPath>
+<g filter="url(#as)"><path d="M100 8 L176 52 V140 L100 192 L24 140 V52 Z" fill="url(#ar)"/></g>
+<path d="M100 8 L176 52 V140 L100 192 L24 140 V52 Z" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/>
+<path d="M100 22 L164 59 V133 L100 177 L36 133 V59 Z" fill="#083344" opacity=".35" transform="translate(0 1.5)"/>
+<path d="M100 22 L164 59 V133 L100 177 L36 133 V59 Z" fill="url(#ab)"/><path d="M100 22 L164 59 V133 L100 177 L36 133 V59 Z" fill="url(#av)"/>
+<g clip-path="url(#ac)"><ellipse cx="100" cy="46" rx="86" ry="52" fill="url(#ah)"/></g>
+<path d="M100 22 L164 59 V133 L100 177 L36 133 V59 Z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.6"/>
+<path d="M100 36 L152 66 V126 L100 160 L48 126 V66 Z" fill="none" stroke="#ECFEFF" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="3 5"/>
+<g filter="url(#ad)"><path d="M112 44 L70 106 H97 L87 156 L132 90 H104 Z" fill="url(#ae)" stroke="#0E7490" stroke-width="2.4" stroke-linejoin="round"/></g>
+<path d="M110 54 L82 100" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>
+<path d="M64 72 H46 M62 92 H42 M158 110 H140 M160 130 H144" stroke="#CFFAFE" stroke-width="3" stroke-linecap="round" opacity=".75"/></svg>

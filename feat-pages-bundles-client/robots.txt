@@ -1,0 +1,49 @@
+# robots.txt for MedOneX (medonex.me)
+# Public pages may be read by people and by AI assistants. Everything else -
+# the question bank, quiz pages, student profiles, dashboards, admin - is
+# login-only and must not be crawled.
+# A short guide for AI systems lives at https://www.medonex.me/llms.txt
+
+User-agent: *
+Content-Signal: search=yes, ai-input=no, ai-train=no, use=reference
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /auth/
+Disallow: /tma/
+Disallow: /claude-labs/
+
+# ---------------------------------------------------------------------------
+# AI crawlers and assistants: public pages only.
+# Longest match wins in robots.txt, so the Allow lines below beat "Disallow: /".
+# ---------------------------------------------------------------------------
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: Amazonbot
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: Bytespider
+Content-Signal: search=yes, ai-input=yes, ai-train=no, use=reference
+Allow: /$
+Allow: /about
+Allow: /founders
+Allow: /terms
+Allow: /docs
+Allow: /social
+Allow: /past-papers
+Allow: /videos
+Allow: /leaderboard
+Allow: /records
+Allow: /blog
+Allow: /research
+Allow: /llms.txt
+Disallow: /
+
+Sitemap: https://www.medonex.me/sitemap.xml

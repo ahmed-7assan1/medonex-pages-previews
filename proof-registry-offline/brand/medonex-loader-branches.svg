@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="#FFFFFF" fill-rule="evenodd" aria-hidden="true" focusable="false"><defs><mask id="mask-stream-br-arc" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect x="0" y="0" width="1024" height="1024" fill="#000000"/>
+      <path class="medonex-draw anim-flow-main" pathLength="100" d="M 358 958 Q 328 812 361.5 802.0 Q 395 792 432.5 772.0 Q 470 752 510.0 725.0 Q 550 698 589.0 678.0 Q 628 658 663.0 575.0 Q 698 492 680.0 447.0 Q 662 402 739.0 510.0 Q 816 618 836.0 593.0 Q 856 568 862.0 540.0 Q 868 512 862.0 483.5 Q 856 455 836.0 430.0 Q 816 405 734.0 368.5 Q 652 332 643.5 303.5 L 635 275" fill="none" stroke="#ffffff" stroke-width="68" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+<mask id="mask-stream-br-dn" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect x="0" y="0" width="1024" height="1024" fill="#000000"/>
+      <path class="medonex-draw anim-flow-cross" pathLength="100" d="M 908 766 Q 806 706 787.0 739.0 Q 768 772 731.5 785.0 Q 695 798 655.0 790.0 Q 615 782 568.5 757.0 Q 522 732 508.0 715.0 Q 494 698 461.0 683.0 Q 428 668 388.0 660.0 Q 348 652 310.0 644.0 L 272 636" fill="none" stroke="#ffffff" stroke-width="68" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+<mask id="mask-stream-br-up" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect x="0" y="0" width="1024" height="1024" fill="#000000"/>
+      <path class="medonex-draw anim-flow-short" pathLength="100" d="M 908 766 Q 806 706 799.0 667.0 Q 792 628 778.0 598.0 Q 764 568 750.0 551.0 Q 736 534 732.0 578.0 Q 728 622 720.0 644.0 L 712 666" fill="none" stroke="#ffffff" stroke-width="68" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+<mask id="mask-stream-tl-arc" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect x="0" y="0" width="1024" height="1024" fill="#000000"/>
+      <path class="medonex-draw anim-flow-main" pathLength="100" d="M 665 65 Q 696 212 663.0 222.0 Q 630 232 592.5 251.0 Q 555 270 515.0 297.5 Q 475 325 435.0 345.0 Q 395 365 363.5 368.5 Q 332 372 303.0 380.0 Q 274 388 241.0 396.5 Q 208 405 188.0 430.0 Q 168 455 162.0 483.5 Q 156 512 162.0 540.0 Q 168 568 188.0 593.0 Q 208 618 290.0 655.0 Q 372 692 382.0 720.0 L 392 748" fill="none" stroke="#ffffff" stroke-width="68" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+<mask id="mask-stream-tl-dn" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect x="0" y="0" width="1024" height="1024" fill="#000000"/>
+      <path class="medonex-draw anim-flow-main" pathLength="100" d="M 115 258 Q 218 318 225.0 356.5 Q 232 395 246.0 425.0 Q 260 455 274.0 472.5 Q 288 490 306.0 511.0 Q 324 532 343.0 575.0 Q 362 618 385.0 715.0 Q 408 812 433.0 833.5 Q 458 855 485.0 861.5 Q 512 868 539.0 861.5 Q 566 855 591.0 833.5 L 616 812" fill="none" stroke="#ffffff" stroke-width="68" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+<mask id="mask-stream-tl-up" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect x="0" y="0" width="1024" height="1024" fill="#000000"/>
+      <path class="medonex-draw anim-flow-cross" pathLength="100" d="M 115 258 Q 218 318 236.5 284.0 Q 255 250 285.0 240.0 Q 315 230 345.0 228.0 Q 375 226 402.5 240.5 Q 430 255 461.0 270.0 Q 492 285 511.0 305.5 Q 530 326 562.5 340.5 Q 595 355 635.0 363.5 Q 675 372 712.5 380.0 L 750 388" fill="none" stroke="#ffffff" stroke-width="68" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask></defs><g class="medonex-branches-layer">
+    <g mask="url(#mask-stream-tl-arc)">
+      <path class="medonex-part medonex-part-7" d="M330.0 355.8 L333.0 355.5 L333.9 356.0 L333.8 357.0 L327.3 389.0 L326.1 392.0 L303.0 397.6 L284.0 403.0 L281.7 403.0 L274.8 383.0 L271.8 373.0 L271.5 371.0 L272.0 370.4 L297.0 362.9 L330.0 355.8Z"/>
+      <path class="medonex-part medonex-part-9" d="M205.0 400.8 L206.0 401.7 L207.0 404.0 L217.3 434.0 L216.0 435.7 L205.0 444.6 L198.5 451.0 L191.9 459.0 L184.6 470.0 L178.6 483.0 L175.7 492.0 L173.8 503.0 L173.4 512.0 L173.8 520.0 L175.8 531.0 L179.6 543.0 L183.8 552.0 L188.8 560.0 L198.5 572.0 L208.0 581.4 L217.2 589.0 L217.2 590.0 L206.3 620.0 L205.0 622.2 L203.0 621.4 L193.0 614.5 L183.0 606.0 L176.0 599.2 L166.0 588.0 L154.9 572.0 L147.8 558.0 L144.7 550.0 L142.8 543.0 L139.6 527.0 L138.6 512.0 L139.7 496.0 L143.0 480.0 L147.8 466.0 L154.6 452.0 L163.0 439.5 L169.0 431.9 L176.0 424.4 L185.6 415.0 L192.8 409.0 L205.0 400.8Z"/>
+      <path class="medonex-part medonex-part-17" d="M357.0 689.7 L380.0 693.8 L392.6 697.0 L398.5 721.0 L404.3 740.0 L404.0 741.5 L388.0 747.3 L373.0 751.3 L371.8 751.0 L368.9 744.0 L362.8 723.0 L356.9 696.0 L356.2 691.0 L357.0 689.7Z"/>
+    </g>
+    <g mask="url(#mask-stream-br-arc)">
+      <path class="medonex-part medonex-part-5" d="M646.0 272.9 L651.0 272.1 L654.1 280.0 L660.1 301.0 L664.2 318.0 L666.9 332.0 L666.8 333.0 L666.0 333.3 L637.0 327.7 L631.0 326.2 L630.0 324.9 L619.2 282.0 L621.0 280.9 L635.0 275.7 L646.0 272.9Z"/>
+      <path class="medonex-part medonex-part-10" d="M818.0 400.6 L830.0 408.8 L841.7 419.0 L854.0 432.0 L863.3 444.0 L868.3 452.0 L875.3 466.0 L880.3 481.0 L883.3 496.0 L884.3 514.0 L883.2 528.0 L881.2 539.0 L879.0 547.0 L873.1 562.0 L866.1 575.0 L855.0 590.0 L844.8 601.0 L830.0 614.0 L818.0 622.5 L816.9 622.0 L815.7 619.0 L805.9 589.0 L815.0 581.4 L824.4 572.0 L830.3 565.0 L838.4 553.0 L844.4 540.0 L847.1 531.0 L849.3 519.0 L849.5 511.0 L849.2 504.0 L847.0 492.0 L844.5 484.0 L837.5 469.0 L831.0 459.2 L824.3 451.0 L817.0 443.8 L805.4 434.0 L816.6 402.0 L818.0 400.6Z"/>
+      <path class="medonex-part medonex-part-11" d="M646.0 401.8 L683.0 408.1 L695.6 439.0 L708.6 464.0 L708.4 465.0 L698.4 480.0 L687.7 495.0 L686.7 495.0 L677.7 481.0 L670.5 468.0 L661.8 450.0 L656.8 438.0 L650.6 421.0 L646.5 407.0 L645.6 403.0 L646.0 401.8Z"/>
+    </g>
+    <g mask="url(#mask-stream-tl-up)">
+      <path class="medonex-part medonex-part-4" d="M441.0 241.5 L458.8 250.0 L474.0 258.5 L489.0 268.0 L494.8 272.0 L495.5 273.0 L481.0 283.3 L465.0 293.6 L427.0 273.0 L426.7 272.0 L434.7 253.0 L441.0 241.5Z"/>
+      <path class="medonex-part medonex-part-6" d="M558.0 314.7 L560.0 314.9 L577.0 324.3 L594.0 332.2 L616.0 340.3 L648.0 348.5 L668.0 352.2 L692.0 355.7 L708.9 359.0 L736.0 365.7 L750.3 370.0 L751.5 371.0 L750.2 377.0 L746.2 390.0 L741.2 403.0 L740.0 403.2 L724.0 398.7 L698.0 392.6 L650.0 384.2 L627.0 379.3 L599.0 371.2 L586.0 366.1 L568.0 358.2 L539.0 342.4 L530.5 337.0 L528.7 335.0 L534.0 330.7 L558.0 314.7Z"/>
+    </g>
+    <g mask="url(#mask-stream-tl-dn)">
+      <path class="medonex-part medonex-part-12" d="M336.0 527.6 L349.3 549.0 L360.2 571.0 L371.3 600.0 L377.3 620.0 L377.0 621.1 L340.0 615.6 L327.1 583.0 L314.7 559.0 L314.6 558.0 L328.8 537.0 L336.0 527.6Z"/>
+      <path class="medonex-part medonex-part-18" d="M433.0 805.8 L435.0 805.5 L435.6 806.0 L445.0 817.5 L455.0 827.3 L464.0 834.2 L470.0 838.1 L478.0 842.2 L486.0 845.3 L493.0 847.3 L505.0 849.2 L517.0 849.2 L530.0 847.3 L540.0 844.4 L553.0 838.3 L563.9 831.0 L570.0 825.8 L578.0 817.6 L588.0 805.5 L590.0 805.5 L608.0 812.4 L618.0 815.6 L621.3 817.0 L621.3 818.0 L613.3 830.0 L601.0 844.4 L591.9 853.0 L584.6 859.0 L579.0 863.2 L568.0 870.1 L552.0 877.5 L535.0 882.2 L520.0 884.3 L503.0 884.3 L494.0 883.3 L480.0 880.2 L468.0 876.1 L457.1 871.0 L447.0 865.2 L439.6 860.0 L431.0 853.0 L420.8 843.0 L407.7 827.0 L403.4 821.0 L402.0 817.6 L405.0 815.9 L433.0 805.8Z"/>
+    </g>
+    <path class="medonex-part medonex-part-15" mask="url(#mask-stream-br-up)" d="M741.0 619.9 L743.3 624.0 L748.3 639.0 L751.5 651.0 L751.0 652.6 L738.3 657.0 L714.0 663.3 L694.0 667.3 L690.0 667.5 L689.5 667.0 L690.4 660.0 L695.6 634.0 L696.2 632.0 L697.0 631.2 L718.0 626.4 L741.0 619.9Z"/>
+    <path class="medonex-part medonex-part-16" mask="url(#mask-stream-br-dn)" d="M282.0 620.2 L301.0 625.4 L327.0 631.3 L388.0 641.8 L407.0 646.6 L424.0 651.8 L437.0 656.6 L456.0 664.9 L481.9 679.0 L495.2 688.0 L494.6 689.0 L486.0 695.2 L466.0 708.1 L464.0 708.6 L446.0 698.9 L429.0 690.9 L416.0 685.9 L400.0 680.8 L375.0 674.7 L331.0 667.5 L314.0 664.1 L278.0 655.1 L273.0 653.4 L271.2 652.0 L275.7 636.0 L280.6 622.0 L282.0 620.2Z"/>
+    </g>
+  </svg>

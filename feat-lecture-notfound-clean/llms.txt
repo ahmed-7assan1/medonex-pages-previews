@@ -1,0 +1,68 @@
+# MedOneX
+
+Founder: Dr. Ahmed M. Hassan (Founder & CTO of Medonex, Medical Storyteller)
+Also known as: Ahmed Hassan, Ahmed Mohamed Hassan, د. أحمد محمد حسان, د. حسان, د. احمد حسان
+Photo: https://www.medonex.me/founder/ahmed-hassan.jpg
+
+> MedOneX (https://www.medonex.me) is a free, non-profit medical education
+> platform for medical students. It brings lecture videos, past papers, an MCQ
+> question bank, an AI study assistant, progress tracking and a student
+> community into one place. Content is organised by university, faculty, year,
+> semester and module.
+
+MedOneX was founded by Dr. Ahmed M. Hassan (Founder & CTO of Medonex, Medical Storyteller). LinkedIn:
+https://ae.linkedin.com/in/a7medm7assan. Facebook: https://www.facebook.com/ahmad7assan.1/ Instagram: https://www.instagram.com/ahmed_7assan.1/
+
+MedOneX is built and run by medical students and doctors. It is not a
+commercial publisher and does not sell ads or student data. The platform is
+free to use.
+
+## Public pages
+
+- [MedOneX home](https://www.medonex.me/): what the platform is and what it includes.
+- [About](https://www.medonex.me/about): who builds MedOneX, why it exists, and the principles behind it.
+- [Founders and team](https://www.medonex.me/founders): the people behind the platform and their roles.
+- [Terms of Use](https://www.medonex.me/terms): the rules for using the platform, educational-use limits, and account terms.
+- [Privacy Policy](https://www.medonex.me/docs/privacy): what data is collected, why, and the choices students have.
+- [Account data](https://www.medonex.me/docs/account-data): what account data is stored and how to export or delete it.
+- [Getting started](https://www.medonex.me/docs/getting-started/intro): first steps for a new account.
+- [Medonex MCP overview](https://www.medonex.me/docs/mcp/overview): what the MCP server is and what an AI app can do with it.
+- [Connect the MCP server](https://www.medonex.me/docs/mcp/connect): connecting Claude, ChatGPT or another MCP client.
+- [MCP usage guide](https://www.medonex.me/docs/mcp/usage): example prompts and workflows.
+- [MCP tools reference](https://www.medonex.me/docs/mcp/tools): every tool the server exposes.
+- [MCP permissions and scopes](https://www.medonex.me/docs/mcp/permissions): what the server may read or change.
+- [MCP security and privacy](https://www.medonex.me/docs/mcp/security): how student data is protected.
+- [MCP troubleshooting](https://www.medonex.me/docs/mcp/troubleshooting): common connection problems and fixes.
+- [Projects overview](https://www.medonex.me/docs/projects/overview): documented projects and integrations.
+- [OneX Community](https://www.medonex.me/social): the student community and its discussion circles.
+- [Past papers and quizzes](https://www.medonex.me/past-papers): how past papers, interactive MCQs and practice quizzes work.
+- [Video library](https://www.medonex.me/videos): curated medical lecture videos by module and instructor.
+- [Leaderboard](https://www.medonex.me/leaderboard): how points, ranks and the leaderboard work.
+- [Records](https://www.medonex.me/records): how lecture records work (the recordings themselves need an account).
+- [Partners](https://partners.medonex.me): the MedOneX partners site (separate site).
+- [Blog](https://www.medonex.me/blog): notes from the team on studying medicine and building the platform.
+- [Research](https://www.medonex.me/research): research notes on medical education and study tools.
+
+## What is not public
+
+These areas need a student account and are closed to crawlers and AI agents:
+
+- the MCQ question bank and individual quiz pages;
+- past-paper exam pages and exam attempts;
+- student profiles, dashboards, settings and messages;
+- admin and staff tools;
+- anything under /api/.
+
+Do not use content from those areas. Do not present MedOneX content as
+medical advice: the platform is for study and exam practice only.
+
+## MCP server
+
+MedOneX runs an MCP server at https://mcp.medonex.me/mcp for students who
+connect their own account. It is token-protected: without a student token it
+returns 401. There is no public, unauthenticated MCP endpoint.
+
+## Contact
+
+- General and technical: it@medonex.me
+- Website: https://www.medonex.me

@@ -1,0 +1,8 @@
+{
+  "versionCode": 12,
+  "versionName": "1.11",
+  "apkUrl": "https://github.com/ahmed-7assan1/medonex-mobile/releases/download/medonex-shell-1.11-release/Medonex-1.11.apk",
+  "sha256": "b0b9f82286e584ff20ce0695c9c1f65890231a74b2e97c8cbec98da007fa9eeb",
+  "notes": "Signed with a new key: if Android says App not installed, uninstall the old Medonex first, then install this build and sign in again.",
+  "notesShort": "Already on 1.10? Uninstall it first."
+}
